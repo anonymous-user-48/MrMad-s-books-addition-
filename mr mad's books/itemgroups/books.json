@@ -1,0 +1,125 @@
+[
+  {
+    "type": "item_group",
+    "id": "novels",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "mmb_99_invisible_city",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dracula",
+        "prob": 2
+      },
+      {
+        "item": "mmb_gate_feral_gods",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dungeon_anarchists_cookbook",
+        "prob": 2
+      },
+      {
+        "item": "mmb_carls_doomsday_scenario",
+        "prob": 2
+      },
+      {
+        "item": "mmb_operation_bounce_house",
+        "prob": 2
+      },
+      {
+        "item": "mmb_modern_american_snipers",
+        "prob": 2
+      },
+      {
+        "item": "mmb_ben_hur",
+        "prob": 2
+      },
+      {
+        "item": "mmb_backshot",
+        "prob": 2
+      },
+      {
+        "item": "mmb_condors_fury",
+        "prob": 2
+      },
+      {
+        "item": "mmb_final_remnant",
+        "prob": 2
+      },
+      {
+        "item": "mmb_halo_fractures",
+        "prob": 2
+      },
+      {
+        "item": "mmb_summon_up_the_blood",
+        "prob": 2
+      },
+      {
+        "item": "mmb_forager",
+        "prob": 2
+      },
+      {
+        "item": "mmb_city_of_ember",
+        "prob": 2
+      },
+      {
+        "item": "mmb_gears_aspho_fields",
+        "prob": 2
+      },
+      {
+        "item": "mmb_metro_2033",
+        "prob": 2
+      },
+      {
+        "item": "mmb_black_wind",
+        "prob": 2
+      },
+      {
+        "item": "mmb_face_third_reich",
+        "prob": 2
+      },
+      {
+        "item": "mmb_enders_shadow",
+        "prob": 2
+      },
+      {
+        "item": "mmb_infinite_sea",
+        "prob": 2
+      },
+      {
+        "item": "mmb_lockdown_escape_furnace",
+        "prob": 2
+      },
+      {
+        "item": "mmb_final_six",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dune_house_atreides",
+        "prob": 2
+      },
+      {
+        "item": "mmb_behind_enemy_lines",
+        "prob": 2
+      },
+      {
+        "item": "mmb_underground_vol1",
+        "prob": 2
+      },
+      {
+        "item": "mmb_henchpersons_guide_unionizing",
+        "prob": 2
+      },
+      {
+        "item": "mmb_rust_programming_language",
+        "prob": 2
+      },
+      {
+        "item": "mmb_world_war_z",
+        "prob": 2
+      }
+    ]
+  }
+]

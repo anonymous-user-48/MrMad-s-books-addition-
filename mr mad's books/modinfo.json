@@ -1,0 +1,15 @@
+[
+  {
+    "type": "MOD_INFO",
+    "id": "mr_mads_books",
+    "name": "Mr. Mad's Books",
+    "authors": [
+      "Mr Mad"
+    ],
+    "description": "Adds the books from Mr Mad's crate as recreational reading.",
+    "category": "content",
+    "dependencies": [
+      "bn"
+    ]
+  }
+]
