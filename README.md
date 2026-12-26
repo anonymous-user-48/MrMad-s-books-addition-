@@ -32,6 +32,6 @@ Books:
 - Behind Enemy Lines by Doyle
 - Underground, Volume 1 by JR de Bard
 - The Henchperson's Guide to Unionizing by Marshall J. Moore
-- The Rust Programming Language by Steve Klabnik, Carol Nichols, and Chris Krycho (teaches electronics to level 1)
+- The Rust Programming Language by Steve Klabnik, Carol Nichols, and Chris Krycho (teaches computers to level 1)
 - The Ultimate Survival Medicine Guide by Joseph Alton, MD, and Amy Alton, ARNP (teaches first aid levels 5 to 6)
 - World War Z by Max Brooks
