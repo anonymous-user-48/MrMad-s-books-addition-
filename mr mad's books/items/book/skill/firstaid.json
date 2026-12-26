@@ -1,0 +1,19 @@
+[
+  {
+    "id": "mmb_ultimate_survival_medicine_guide",
+    "type": "BOOK",
+    "name": {
+      "str": "The Ultimate Survival Medicine Guide",
+      "str_pl": "copies of The Ultimate Survival Medicine Guide"
+    },
+    "description": "A thick prepper medical manual on emergency preparedness and treating injuries and illness when professional help is unavailable. By Joseph Alton, MD, and Amy Alton, ARNP.",
+    "copy-from": "paperback_novel",
+    "price": "40 USD",
+    "intelligence": 9,
+    "time": "45 m",
+    "fun": -1,
+    "skill": "firstaid",
+    "required_level": 5,
+    "max_level": 6
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "mmb_rust_programming_language",
+    "type": "BOOK",
+    "name": {
+      "str": "The Rust Programming Language",
+      "str_pl": "copies of The Rust Programming Language"
+    },
+    "description": "The official guide to the Rust programming language. Dense, thorough, and not exactly light reading. By Steve Klabnik, Carol Nichols, and Chris Krycho.",
+    "copy-from": "paperback_novel",
+    "price": "30 USD",
+    "intelligence": 9,
+    "time": "90 m",
+    "fun": -1,
+    "skill": "electronics",
+    "max_level": 1
+  }
+]

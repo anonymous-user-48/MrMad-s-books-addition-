@@ -1,0 +1,35 @@
+[
+  {
+    "type": "item_group",
+    "id": "novels",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "mmb_rust_programming_language",
+        "prob": 2
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "homebooks",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "mmb_rust_programming_language",
+        "prob": 5
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "manuals_school",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "mmb_rust_programming_language",
+        "prob": 5
+      }
+    ]
+  }
+]

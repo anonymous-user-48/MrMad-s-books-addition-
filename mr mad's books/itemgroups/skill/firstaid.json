@@ -1,0 +1,46 @@
+[
+  {
+    "type": "item_group",
+    "id": "novels",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "mmb_ultimate_survival_medicine_guide",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "doctors_books",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "mmb_ultimate_survival_medicine_guide",
+        "prob": 25
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "textbooks_school",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "mmb_ultimate_survival_medicine_guide",
+        "prob": 3
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "lab_bookshelves",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "mmb_ultimate_survival_medicine_guide",
+        "prob": 2
+      }
+    ]
+  }
+]

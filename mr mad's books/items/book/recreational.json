@@ -1,0 +1,394 @@
+[
+  {
+    "id": "mmb_99_invisible_city",
+    "type": "BOOK",
+    "name": {
+      "str": "The 99% Invisible City",
+      "str_pl": "copies of The 99% Invisible City"
+    },
+    "description": "A tour of the overlooked design hiding in everyday streets, signs, and infrastructure. By Roman Mars and Kurt Kohlstedt.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_dracula",
+    "type": "BOOK",
+    "name": {
+      "str": "Dracula",
+      "str_pl": "copies of Dracula"
+    },
+    "description": "A gothic horror classic told through letters and journals, following a Transylvanian count's move to England. By Bram Stoker.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_gate_feral_gods",
+    "type": "BOOK",
+    "name": {
+      "str": "The Gate of the Feral Gods",
+      "str_pl": "copies of The Gate of the Feral Gods"
+    },
+    "description": "A dungeon-crawl adventure novel where televised survival, monsters, and dark comedy collide. By Matt Dinniman.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_dungeon_anarchists_cookbook",
+    "type": "BOOK",
+    "name": {
+      "str": "The Dungeon Anarchist's Cookbook",
+      "str_pl": "copies of The Dungeon Anarchist's Cookbook"
+    },
+    "description": "The third dungeon-crawl adventure, full of traps, factions, and increasingly unhinged floor mechanics. By Matt Dinniman.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_carls_doomsday_scenario",
+    "type": "BOOK",
+    "name": {
+      "str": "Carl's Doomsday Scenario",
+      "str_pl": "copies of Carl's Doomsday Scenario"
+    },
+    "description": "A dungeon-crawl adventure where the end of the world is a game show and the contestants are unwilling. By Matt Dinniman.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_operation_bounce_house",
+    "type": "BOOK",
+    "name": {
+      "str": "Operation Bounce House",
+      "str_pl": "copies of Operation Bounce House"
+    },
+    "description": "A science-fiction adventure about a backwater colony, remote-controlled war machines, and very bad odds. By Matt Dinniman.",
+    "copy-from": "paperback_novel",
+    "price": "20 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_modern_american_snipers",
+    "type": "BOOK",
+    "name": {
+      "str": "Modern American Snipers",
+      "str_pl": "copies of Modern American Snipers"
+    },
+    "description": "A nonfiction account of American military snipers and the missions they carried out. By Chris Martin.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 1
+  },
+  {
+    "id": "mmb_ben_hur",
+    "type": "BOOK",
+    "name": {
+      "str": "Ben-Hur",
+      "str_pl": "copies of Ben-Hur"
+    },
+    "description": "A sweeping historical epic of betrayal, slavery, chariot racing, and redemption in the ancient world. By Lew Wallace.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 8,
+    "time": "90 m",
+    "fun": 1
+  },
+  {
+    "id": "mmb_backshot",
+    "type": "BOOK",
+    "name": {
+      "str": "Backshot",
+      "str_pl": "copies of Backshot"
+    },
+    "description": "A military science-fiction novel about marines fighting an interstellar war far from home. By David Sherman and Dan Cragg.",
+    "copy-from": "paperback_novel",
+    "price": "9 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_condors_fury",
+    "type": "BOOK",
+    "name": {
+      "str": "Condor's Fury",
+      "str_pl": "copies of Condor's Fury"
+    },
+    "description": "A NUMA adventure novel racing to stop a weapon that could turn the oceans into a battlefield. By Clive Cussler and Graham Brown.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_final_remnant",
+    "type": "BOOK",
+    "name": {
+      "str": "The Final Remnant",
+      "str_pl": "copies of The Final Remnant"
+    },
+    "description": "An apocalyptic thriller about faith, survival, and the last days of a collapsing world. By Terry James and Heather Renae.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_halo_fractures",
+    "type": "BOOK",
+    "name": {
+      "str": "Halo: Fractures",
+      "str_pl": "copies of Halo: Fractures"
+    },
+    "description": "A collection of short stories set across the Halo universe, from soldiers to civilians caught in the war. By various authors.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_summon_up_the_blood",
+    "type": "BOOK",
+    "name": {
+      "str": "Summon Up the Blood",
+      "str_pl": "copies of Summon Up the Blood"
+    },
+    "description": "A historical crime novel set in wartime London, following a detective hunting a killer. By R. N. Morris.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 7,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_forager",
+    "type": "BOOK",
+    "name": {
+      "str": "Forager",
+      "str_pl": "copies of Forager"
+    },
+    "description": "A science-fiction survival novel about a lone man eking out a life on a hostile alien world. By Peter R. Stone.",
+    "copy-from": "paperback_novel",
+    "price": "10 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_city_of_ember",
+    "type": "BOOK",
+    "name": {
+      "str": "The City of Ember",
+      "str_pl": "copies of The City of Ember"
+    },
+    "description": "A young-adult novel about an underground city whose lights are failing and two kids searching for a way out. By Jeanne DuPrau.",
+    "copy-from": "paperback_novel",
+    "price": "10 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_gears_aspho_fields",
+    "type": "BOOK",
+    "name": {
+      "str": "Gears of War: Aspho Fields",
+      "str_pl": "copies of Gears of War: Aspho Fields"
+    },
+    "description": "A military science-fiction novel about soldiers, brotherhood, and a battle that still haunts them. By Karen Traviss.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_metro_2033",
+    "type": "BOOK",
+    "name": {
+      "str": "Metro 2033",
+      "str_pl": "copies of Metro 2033"
+    },
+    "description": "A post-apocalyptic novel set in the Moscow metro tunnels, where station-cities fight monsters and each other. By Dmitry Glukhovsky.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 7,
+    "time": "70 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_black_wind",
+    "type": "BOOK",
+    "name": {
+      "str": "Black Wind",
+      "str_pl": "copies of Black Wind"
+    },
+    "description": "A Dirk Pitt adventure novel chasing a decades-old weapon across the Pacific. By Clive Cussler and Dirk Cussler.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_face_third_reich",
+    "type": "BOOK",
+    "name": {
+      "str": "The Face of the Third Reich",
+      "str_pl": "copies of The Face of the Third Reich"
+    },
+    "description": "A historical study of the leaders and personalities behind Nazi Germany. Heavy reading. By Joachim C. Fest.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 8,
+    "time": "70 m",
+    "fun": 0
+  },
+  {
+    "id": "mmb_enders_shadow",
+    "type": "BOOK",
+    "name": {
+      "str": "Ender's Shadow",
+      "str_pl": "copies of Ender's Shadow"
+    },
+    "description": "A science-fiction novel retelling a child-soldier war from the perspective of a brilliant street kid. By Orson Scott Card.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_infinite_sea",
+    "type": "BOOK",
+    "name": {
+      "str": "The Infinite Sea",
+      "str_pl": "copies of The Infinite Sea"
+    },
+    "description": "A young-adult alien-invasion novel about survivors who can no longer trust anyone, including each other. By Rick Yancey.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_lockdown_escape_furnace",
+    "type": "BOOK",
+    "name": {
+      "str": "Lockdown: Escape from Furnace",
+      "str_pl": "copies of Lockdown: Escape from Furnace"
+    },
+    "description": "A young-adult horror novel about a boy framed for murder and sent to a brutal underground prison. By Alexander Gordon Smith.",
+    "copy-from": "paperback_novel",
+    "price": "10 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_final_six",
+    "type": "BOOK",
+    "name": {
+      "str": "The Final Six",
+      "str_pl": "copies of The Final Six"
+    },
+    "description": "A young-adult science-fiction novel about teenagers selected for a mission to save humanity. By Alexandra Monir.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_dune_house_atreides",
+    "type": "BOOK",
+    "name": {
+      "str": "Dune: House Atreides",
+      "str_pl": "copies of Dune: House Atreides"
+    },
+    "description": "A science-fiction prequel of noble houses, desert planets, and political intrigue. By Brian Herbert and Kevin J. Anderson.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 7,
+    "time": "70 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_behind_enemy_lines",
+    "type": "BOOK",
+    "name": {
+      "str": "Behind Enemy Lines",
+      "str_pl": "copies of Behind Enemy Lines"
+    },
+    "description": "A military history of operations conducted behind enemy lines. The spine gives no subtitle. By Doyle.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 7,
+    "time": "50 m",
+    "fun": 1
+  },
+  {
+    "id": "mmb_underground_vol1",
+    "type": "BOOK",
+    "name": {
+      "str": "Underground, Volume 1",
+      "str_pl": "copies of Underground, Volume 1"
+    },
+    "description": "The first volume of a graphic novel set in a harsh underground world. By JR de Bard.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 5,
+    "time": "20 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_henchpersons_guide_unionizing",
+    "type": "BOOK",
+    "name": {
+      "str": "The Henchperson's Guide to Unionizing",
+      "str_pl": "copies of The Henchperson's Guide to Unionizing"
+    },
+    "description": "A comedic novel about henchpeople organizing for better treatment from their villainous employers. By Marshall J. Moore.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_world_war_z",
+    "type": "BOOK",
+    "name": {
+      "str": "World War Z",
+      "str_pl": "copies of World War Z"
+    },
+    "description": "An oral history of a global zombie war, told through interviews with survivors around the world. By Max Brooks.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 3
+  }
+]
