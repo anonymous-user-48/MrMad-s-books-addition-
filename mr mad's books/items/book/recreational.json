@@ -384,7 +384,7 @@
       "str": "World War Z",
       "str_pl": "copies of World War Z"
     },
-    "description": "An oral history of a global zombie war, told through interviews with survivors around the world. By Max Brooks. Entertaining, but it is fiction from another world — it contains no real useful information about the zombies of Bright Nights.",
+    "description": "An oral history of a global zombie war, told through interviews with survivors around the world. By Max Brooks. Entertaining, but it is fiction from another world — it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "18 USD",
     "intelligence": 7,
@@ -398,7 +398,7 @@
       "str": "The Living Dead 2",
       "str_pl": "copies of The Living Dead 2"
     },
-    "description": "A hefty anthology of zombie stories from many hands. Edited by John Joseph Adams. Pure fiction, though: none of it contains any real useful information about the zombies of Bright Nights.",
+    "description": "A hefty anthology of zombie stories from many hands. Edited by John Joseph Adams. Pure fiction, though: none of it contains any real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "20 USD",
     "intelligence": 7,
@@ -412,7 +412,7 @@
       "str": "Zombies: Encounters with the Hungry Dead",
       "str_pl": "copies of Zombies: Encounters with the Hungry Dead"
     },
-    "description": "An anthology of zombie encounters, from the classic to the contemporary. Edited by John Skipp. The encounters are invented, however, and offer no real useful information about the zombies of Bright Nights.",
+    "description": "An anthology of zombie encounters, from the classic to the contemporary. Edited by John Skipp. The encounters are invented, however, and offer no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "18 USD",
     "intelligence": 7,
@@ -426,7 +426,7 @@
       "str": "Thunder and Ashes",
       "str_pl": "copies of Thunder and Ashes"
     },
-    "description": "The second Morningstar Strain novel, as a military convoy pushes through a country overrun by the infected. By Z. A. Recht. Its infected are fictional, though, and it contains no real useful information about the zombies of Bright Nights.",
+    "description": "The second Morningstar Strain novel, as a military convoy pushes through a country overrun by the infected. By Z. A. Recht. Its infected are fictional, though, and it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 6,
@@ -440,7 +440,7 @@
       "str": "Survivors",
       "str_pl": "copies of Survivors"
     },
-    "description": "The third Morningstar Strain novel, following scattered survivors as the infected close in. By Z. A. Recht. A work of fiction — it contains no real useful information about the zombies of Bright Nights.",
+    "description": "The third Morningstar Strain novel, following scattered survivors as the infected close in. By Z. A. Recht. A work of fiction — it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 6,
@@ -454,7 +454,7 @@
       "str": "Plague of the Dead",
       "str_pl": "copies of Plague of the Dead"
     },
-    "description": "The first Morningstar Strain novel, where a fast-moving plague turns the dead hungry. By Z. A. Recht. Its plague is fictional, and it contains no real useful information about the zombies of Bright Nights.",
+    "description": "The first Morningstar Strain novel, where a fast-moving plague turns the dead hungry. By Z. A. Recht. Its plague is fictional, and it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 6,
@@ -468,7 +468,7 @@
       "str": "Patient Zero",
       "str_pl": "copies of Patient Zero"
     },
-    "description": "A thriller about a covert team hunting weaponized zombies before they are unleashed. By Jonathan Maberry. Fictional weaponized zombies, though — it contains no real useful information about the zombies of Bright Nights.",
+    "description": "A thriller about a covert team hunting weaponized zombies before they are unleashed. By Jonathan Maberry. Fictional weaponized zombies, though — it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 6,
@@ -482,7 +482,7 @@
       "str": "Nights of the Living Dead",
       "str_pl": "copies of Nights of the Living Dead"
     },
-    "description": "An anthology of stories set around the night the dead first rose. Edited by George A. Romero and Jonathan Maberry. The stories are fiction and contain no real useful information about the zombies of Bright Nights.",
+    "description": "An anthology of stories set around the night the dead first rose. Edited by George A. Romero and Jonathan Maberry. The stories are fiction and contain no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "18 USD",
     "intelligence": 7,
@@ -496,7 +496,7 @@
       "str": "The Zombie Combat Manual",
       "str_pl": "copies of The Zombie Combat Manual"
     },
-    "description": "A tongue-in-cheek guide to fighting the living dead, from weapons to tactics. By Roger Ma. Despite the title, it is a joke book, not a field manual — it contains no real useful information about the zombies of Bright Nights.",
+    "description": "A tongue-in-cheek guide to fighting the living dead, from weapons to tactics. By Roger Ma. Despite the title, it is a joke book, not a field manual — it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "15 USD",
     "intelligence": 6,
@@ -566,7 +566,7 @@
       "str": "The Zombie Survival Guide",
       "str_pl": "copies of The Zombie Survival Guide"
     },
-    "description": "A deadpan manual of preparation, weapons, and tactics for a zombie outbreak. By Max Brooks. Despite the title, its advice is fictional and outdated — it contains no real useful information about the zombies of Bright Nights.",
+    "description": "A deadpan manual of preparation, weapons, and tactics for a zombie outbreak. By Max Brooks. Despite the title, its advice is fictional and outdated — it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "15 USD",
     "intelligence": 6,
@@ -608,7 +608,7 @@
       "str": "The Living Dead",
       "str_pl": "copies of The Living Dead"
     },
-    "description": "A sprawling novel of the zombie apocalypse from its first day onward. By George A. Romero and Daniel Kraus. Fiction, though: it contains no real useful information about the zombies of Bright Nights.",
+    "description": "A sprawling novel of the zombie apocalypse from its first day onward. By George A. Romero and Daniel Kraus. Fiction, though: it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "28 USD",
     "intelligence": 7,
@@ -622,7 +622,7 @@
       "str": "Zombie, Indiana",
       "str_pl": "copies of Zombie, Indiana"
     },
-    "description": "A zombie outbreak hits Indianapolis while a governor's daughter goes missing. By Scott Kenemore. Its outbreak is fictional, and it contains no real useful information about the zombies of Bright Nights.",
+    "description": "A zombie outbreak hits Indianapolis while a governor's daughter goes missing. By Scott Kenemore. Its outbreak is fictional, and it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 6,
