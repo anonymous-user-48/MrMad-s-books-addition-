@@ -115,6 +115,98 @@
       {
         "item": "mmb_world_war_z",
         "prob": 2
+      },
+      {
+        "item": "mmb_spider_man",
+        "prob": 2
+      },
+      {
+        "item": "mmb_living_dead_2",
+        "prob": 2
+      },
+      {
+        "item": "mmb_zombies_encounters",
+        "prob": 2
+      },
+      {
+        "item": "mmb_thunder_and_ashes",
+        "prob": 2
+      },
+      {
+        "item": "mmb_survivors_recht",
+        "prob": 2
+      },
+      {
+        "item": "mmb_plague_of_the_dead",
+        "prob": 2
+      },
+      {
+        "item": "mmb_patient_zero",
+        "prob": 2
+      },
+      {
+        "item": "mmb_nights_of_the_living_dead",
+        "prob": 2
+      },
+      {
+        "item": "mmb_zombie_combat_manual",
+        "prob": 2
+      },
+      {
+        "item": "mmb_once_upon_time_hollywood",
+        "prob": 2
+      },
+      {
+        "item": "mmb_black_house_theroux",
+        "prob": 2
+      },
+      {
+        "item": "mmb_art_of_war",
+        "prob": 2
+      },
+      {
+        "item": "mmb_masters_art_of_command",
+        "prob": 2
+      },
+      {
+        "item": "mmb_selected_works_poe",
+        "prob": 2
+      },
+      {
+        "item": "mmb_diary_ellen_rimbauer",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dead_zone",
+        "prob": 2
+      },
+      {
+        "item": "mmb_zombie_survival_guide",
+        "prob": 2
+      },
+      {
+        "item": "mmb_tales_of_horror_lovecraft",
+        "prob": 2
+      },
+      {
+        "item": "mmb_endless_apocalypse",
+        "prob": 2
+      },
+      {
+        "item": "mmb_living_dead_romero",
+        "prob": 2
+      },
+      {
+        "item": "mmb_zombie_indiana",
+        "prob": 2
+      },
+      {
+        "item": "mmb_children_of_the_atom",
+        "prob": 2
+      },
+      {
+        "item": "mmb_prey_crichton",
+        "prob": 2
       }
     ]
   }

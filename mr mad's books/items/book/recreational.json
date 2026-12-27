@@ -390,5 +390,327 @@
     "intelligence": 7,
     "time": "60 m",
     "fun": 3
+  },
+  {
+    "id": "mmb_spider_man",
+    "type": "BOOK",
+    "name": {
+      "str": "Spider-Man",
+      "str_pl": "copies of Spider-Man"
+    },
+    "description": "A novelization of the film, following a teenager whose spider bite turns into a double life of heroics and guilt. By David Koepp, based on the Marvel comic by Stan Lee.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_living_dead_2",
+    "type": "BOOK",
+    "name": {
+      "str": "The Living Dead 2",
+      "str_pl": "copies of The Living Dead 2"
+    },
+    "description": "A hefty anthology of zombie stories from many hands. Edited by John Joseph Adams.",
+    "copy-from": "paperback_novel",
+    "price": "20 USD",
+    "intelligence": 7,
+    "time": "90 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_zombies_encounters",
+    "type": "BOOK",
+    "name": {
+      "str": "Zombies: Encounters with the Hungry Dead",
+      "str_pl": "copies of Zombies: Encounters with the Hungry Dead"
+    },
+    "description": "An anthology of zombie encounters, from the classic to the contemporary. Edited by John Skipp.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 7,
+    "time": "80 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_thunder_and_ashes",
+    "type": "BOOK",
+    "name": {
+      "str": "Thunder and Ashes",
+      "str_pl": "copies of Thunder and Ashes"
+    },
+    "description": "The second Morningstar Strain novel, as a military convoy pushes through a country overrun by the infected. By Z. A. Recht.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_survivors_recht",
+    "type": "BOOK",
+    "name": {
+      "str": "Survivors",
+      "str_pl": "copies of Survivors"
+    },
+    "description": "The third Morningstar Strain novel, following scattered survivors as the infected close in. By Z. A. Recht.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_plague_of_the_dead",
+    "type": "BOOK",
+    "name": {
+      "str": "Plague of the Dead",
+      "str_pl": "copies of Plague of the Dead"
+    },
+    "description": "The first Morningstar Strain novel, where a fast-moving plague turns the dead hungry. By Z. A. Recht.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_patient_zero",
+    "type": "BOOK",
+    "name": {
+      "str": "Patient Zero",
+      "str_pl": "copies of Patient Zero"
+    },
+    "description": "A thriller about a covert team hunting weaponized zombies before they are unleashed. By Jonathan Maberry.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_nights_of_the_living_dead",
+    "type": "BOOK",
+    "name": {
+      "str": "Nights of the Living Dead",
+      "str_pl": "copies of Nights of the Living Dead"
+    },
+    "description": "An anthology of stories set around the night the dead first rose. Edited by George A. Romero and Jonathan Maberry.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 7,
+    "time": "70 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_zombie_combat_manual",
+    "type": "BOOK",
+    "name": {
+      "str": "The Zombie Combat Manual",
+      "str_pl": "copies of The Zombie Combat Manual"
+    },
+    "description": "A tongue-in-cheek guide to fighting the living dead, from weapons to tactics. By Roger Ma.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_once_upon_time_hollywood",
+    "type": "BOOK",
+    "name": {
+      "str": "Once Upon a Time in Hollywood",
+      "str_pl": "copies of Once Upon a Time in Hollywood"
+    },
+    "description": "A novel of fading fame, stuntmen, and 1969 Los Angeles. By Quentin Tarantino.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 7,
+    "time": "70 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_black_house_theroux",
+    "type": "BOOK",
+    "name": {
+      "str": "The Black House",
+      "str_pl": "copies of The Black House"
+    },
+    "description": "A novel about a family and the dark house at the center of their lives. By Paul Theroux.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 7,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_art_of_war",
+    "type": "BOOK",
+    "name": {
+      "str": "The Art of War",
+      "str_pl": "copies of The Art of War"
+    },
+    "description": "The classic treatise on strategy, deception, and winning without fighting. By Sun Tzu.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 8,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_masters_art_of_command",
+    "type": "BOOK",
+    "name": {
+      "str": "Masters of the Art of Command",
+      "str_pl": "copies of Masters of the Art of Command"
+    },
+    "description": "A study of great captains and how they led armies to victory. By Martin Blumenson and James L. Stokesbury.",
+    "copy-from": "paperback_novel",
+    "price": "25 USD",
+    "intelligence": 8,
+    "time": "80 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_selected_works_poe",
+    "type": "BOOK",
+    "name": {
+      "str": "Selected Works of Edgar Allan Poe",
+      "str_pl": "copies of Selected Works of Edgar Allan Poe"
+    },
+    "description": "Tales and poems of gothic dread, madness, and premature burial. By Edgar Allan Poe.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 8,
+    "time": "80 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_diary_ellen_rimbauer",
+    "type": "BOOK",
+    "name": {
+      "str": "The Diary of Ellen Rimbauer: My Life at Rose Red",
+      "str_pl": "copies of The Diary of Ellen Rimbauer: My Life at Rose Red"
+    },
+    "description": "The diary of a woman whose mansion grows stranger and more dangerous by the year. Edited by Joyce Reardon.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_dead_zone",
+    "type": "BOOK",
+    "name": {
+      "str": "The Dead Zone",
+      "str_pl": "copies of The Dead Zone"
+    },
+    "description": "A man wakes from a coma with a psychic gift that shows him terrible futures. By Stephen King.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 7,
+    "time": "70 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_zombie_survival_guide",
+    "type": "BOOK",
+    "name": {
+      "str": "The Zombie Survival Guide",
+      "str_pl": "copies of The Zombie Survival Guide"
+    },
+    "description": "A deadpan manual of preparation, weapons, and tactics for a zombie outbreak. By Max Brooks.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_tales_of_horror_lovecraft",
+    "type": "BOOK",
+    "name": {
+      "str": "Tales of Horror",
+      "str_pl": "copies of Tales of Horror"
+    },
+    "description": "Collected tales of cosmic dread and things man was not meant to know. By H. P. Lovecraft.",
+    "copy-from": "paperback_novel",
+    "price": "20 USD",
+    "intelligence": 8,
+    "time": "90 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_endless_apocalypse",
+    "type": "BOOK",
+    "name": {
+      "str": "Endless Apocalypse Short Stories",
+      "str_pl": "copies of Endless Apocalypse Short Stories"
+    },
+    "description": "An anthology of apocalypse stories, classic and new, about the end of civilized life.",
+    "copy-from": "paperback_novel",
+    "price": "20 USD",
+    "intelligence": 7,
+    "time": "90 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_living_dead_romero",
+    "type": "BOOK",
+    "name": {
+      "str": "The Living Dead",
+      "str_pl": "copies of The Living Dead"
+    },
+    "description": "A sprawling novel of the zombie apocalypse from its first day onward. By George A. Romero and Daniel Kraus.",
+    "copy-from": "paperback_novel",
+    "price": "28 USD",
+    "intelligence": 7,
+    "time": "90 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_zombie_indiana",
+    "type": "BOOK",
+    "name": {
+      "str": "Zombie, Indiana",
+      "str_pl": "copies of Zombie, Indiana"
+    },
+    "description": "A zombie outbreak hits Indianapolis while a governor's daughter goes missing. By Scott Kenemore.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_children_of_the_atom",
+    "type": "BOOK",
+    "name": {
+      "str": "Children of the Atom",
+      "str_pl": "copies of Children of the Atom"
+    },
+    "description": "A science-fiction novel about children born with extraordinary minds after atomic exposure. By Wilmar Shiras.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_prey_crichton",
+    "type": "BOOK",
+    "name": {
+      "str": "Prey",
+      "str_pl": "copies of Prey"
+    },
+    "description": "A thriller about swarms of microscopic machines evolving beyond their creators' control. By Michael Crichton.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 2
   }
 ]
