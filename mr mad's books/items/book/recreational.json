@@ -14,87 +14,45 @@
     "fun": 2
   },
   {
-    "id": "mmb_dracula",
+    "id": "mmb_art_of_war",
     "type": "BOOK",
     "name": {
-      "str": "Dracula",
-      "str_pl": "copies of Dracula"
+      "str": "The Art of War",
+      "str_pl": "copies of The Art of War"
     },
-    "description": "A gothic horror classic told through letters and journals, following a Transylvanian count's move to England. By Bram Stoker.",
+    "description": "The classic treatise on strategy, deception, and winning without fighting. By Sun Tzu.",
     "copy-from": "paperback_novel",
-    "price": "12 USD",
-    "intelligence": 7,
-    "time": "60 m",
+    "price": "15 USD",
+    "intelligence": 8,
+    "time": "40 m",
     "fun": 2
   },
   {
-    "id": "mmb_gate_feral_gods",
+    "id": "mmb_backshot",
     "type": "BOOK",
     "name": {
-      "str": "The Gate of the Feral Gods",
-      "str_pl": "copies of The Gate of the Feral Gods"
+      "str": "Backshot",
+      "str_pl": "copies of Backshot"
     },
-    "description": "A dungeon-crawl adventure novel where televised survival, monsters, and dark comedy collide. By Matt Dinniman.",
+    "description": "A military science-fiction novel about marines fighting an interstellar war far from home. By David Sherman and Dan Cragg.",
     "copy-from": "paperback_novel",
-    "price": "18 USD",
+    "price": "9 USD",
     "intelligence": 6,
-    "time": "60 m",
-    "fun": 3
+    "time": "40 m",
+    "fun": 2
   },
   {
-    "id": "mmb_dungeon_anarchists_cookbook",
+    "id": "mmb_behind_enemy_lines",
     "type": "BOOK",
     "name": {
-      "str": "The Dungeon Anarchist's Cookbook",
-      "str_pl": "copies of The Dungeon Anarchist's Cookbook"
+      "str": "Behind Enemy Lines",
+      "str_pl": "copies of Behind Enemy Lines"
     },
-    "description": "The third dungeon-crawl adventure, full of traps, factions, and increasingly unhinged floor mechanics. By Matt Dinniman.",
+    "description": "A military history of operations conducted behind enemy lines. The spine gives no subtitle. By Doyle.",
     "copy-from": "paperback_novel",
-    "price": "18 USD",
-    "intelligence": 6,
-    "time": "60 m",
-    "fun": 3
-  },
-  {
-    "id": "mmb_carls_doomsday_scenario",
-    "type": "BOOK",
-    "name": {
-      "str": "Carl's Doomsday Scenario",
-      "str_pl": "copies of Carl's Doomsday Scenario"
-    },
-    "description": "A dungeon-crawl adventure where the end of the world is a game show and the contestants are unwilling. By Matt Dinniman.",
-    "copy-from": "paperback_novel",
-    "price": "18 USD",
-    "intelligence": 6,
-    "time": "60 m",
-    "fun": 3
-  },
-  {
-    "id": "mmb_operation_bounce_house",
-    "type": "BOOK",
-    "name": {
-      "str": "Operation Bounce House",
-      "str_pl": "copies of Operation Bounce House"
-    },
-    "description": "A science-fiction adventure about a backwater colony, remote-controlled war machines, and very bad odds. By Matt Dinniman.",
-    "copy-from": "paperback_novel",
-    "price": "20 USD",
-    "intelligence": 6,
-    "time": "60 m",
-    "fun": 3
-  },
-  {
-    "id": "mmb_modern_american_snipers",
-    "type": "BOOK",
-    "name": {
-      "str": "Modern American Snipers",
-      "str_pl": "copies of Modern American Snipers"
-    },
-    "description": "A nonfiction account of American military snipers and the missions they carried out. By Chris Martin.",
-    "copy-from": "paperback_novel",
-    "price": "16 USD",
+    "price": "12 USD",
     "intelligence": 7,
-    "time": "60 m",
+    "time": "50 m",
     "fun": 1
   },
   {
@@ -112,15 +70,57 @@
     "fun": 1
   },
   {
-    "id": "mmb_backshot",
+    "id": "mmb_black_wind",
     "type": "BOOK",
     "name": {
-      "str": "Backshot",
-      "str_pl": "copies of Backshot"
+      "str": "Black Wind",
+      "str_pl": "copies of Black Wind"
     },
-    "description": "A military science-fiction novel about marines fighting an interstellar war far from home. By David Sherman and Dan Cragg.",
+    "description": "A Dirk Pitt adventure novel chasing a decades-old weapon across the Pacific. By Clive Cussler and Dirk Cussler.",
     "copy-from": "paperback_novel",
-    "price": "9 USD",
+    "price": "14 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_carls_doomsday_scenario",
+    "type": "BOOK",
+    "name": {
+      "str": "Carl's Doomsday Scenario",
+      "str_pl": "copies of Carl's Doomsday Scenario"
+    },
+    "description": "A dungeon-crawl adventure where the end of the world is a game show and the contestants are unwilling. By Matt Dinniman.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_children_of_the_atom",
+    "type": "BOOK",
+    "name": {
+      "str": "Children of the Atom",
+      "str_pl": "copies of Children of the Atom"
+    },
+    "description": "A science-fiction novel about children born with extraordinary minds after atomic exposure. By Wilmar Shiras.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_city_of_ember",
+    "type": "BOOK",
+    "name": {
+      "str": "The City of Ember",
+      "str_pl": "copies of The City of Ember"
+    },
+    "description": "A young-adult novel about an underground city whose lights are failing and two kids searching for a way out. By Jeanne DuPrau.",
+    "copy-from": "paperback_novel",
+    "price": "10 USD",
     "intelligence": 6,
     "time": "40 m",
     "fun": 2
@@ -140,115 +140,87 @@
     "fun": 2
   },
   {
-    "id": "mmb_final_remnant",
+    "id": "mmb_dead_zone",
     "type": "BOOK",
     "name": {
-      "str": "The Final Remnant",
-      "str_pl": "copies of The Final Remnant"
+      "str": "The Dead Zone",
+      "str_pl": "copies of The Dead Zone"
     },
-    "description": "An apocalyptic thriller about faith, survival, and the last days of a collapsing world. By Terry James and Heather Renae.",
-    "copy-from": "paperback_novel",
-    "price": "12 USD",
-    "intelligence": 6,
-    "time": "40 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_halo_fractures",
-    "type": "BOOK",
-    "name": {
-      "str": "Halo: Fractures",
-      "str_pl": "copies of Halo: Fractures"
-    },
-    "description": "A collection of short stories set across the Halo universe, from soldiers to civilians caught in the war. By various authors.",
-    "copy-from": "paperback_novel",
-    "price": "14 USD",
-    "intelligence": 6,
-    "time": "50 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_summon_up_the_blood",
-    "type": "BOOK",
-    "name": {
-      "str": "Summon Up the Blood",
-      "str_pl": "copies of Summon Up the Blood"
-    },
-    "description": "A historical crime novel set in wartime London, following a detective hunting a killer. By R. N. Morris.",
-    "copy-from": "paperback_novel",
-    "price": "12 USD",
-    "intelligence": 7,
-    "time": "50 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_forager",
-    "type": "BOOK",
-    "name": {
-      "str": "Forager",
-      "str_pl": "copies of Forager"
-    },
-    "description": "A science-fiction survival novel about a lone man eking out a life on a hostile alien world. By Peter R. Stone.",
-    "copy-from": "paperback_novel",
-    "price": "10 USD",
-    "intelligence": 6,
-    "time": "40 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_city_of_ember",
-    "type": "BOOK",
-    "name": {
-      "str": "The City of Ember",
-      "str_pl": "copies of The City of Ember"
-    },
-    "description": "A young-adult novel about an underground city whose lights are failing and two kids searching for a way out. By Jeanne DuPrau.",
-    "copy-from": "paperback_novel",
-    "price": "10 USD",
-    "intelligence": 6,
-    "time": "40 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_gears_aspho_fields",
-    "type": "BOOK",
-    "name": {
-      "str": "Gears of War: Aspho Fields",
-      "str_pl": "copies of Gears of War: Aspho Fields"
-    },
-    "description": "A military science-fiction novel about soldiers, brotherhood, and a battle that still haunts them. By Karen Traviss.",
-    "copy-from": "paperback_novel",
-    "price": "12 USD",
-    "intelligence": 6,
-    "time": "50 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_metro_2033",
-    "type": "BOOK",
-    "name": {
-      "str": "Metro 2033",
-      "str_pl": "copies of Metro 2033"
-    },
-    "description": "A post-apocalyptic novel set in the Moscow metro tunnels, where station-cities fight monsters and each other. By Dmitry Glukhovsky.",
+    "description": "A man wakes from a coma with a psychic gift that shows him terrible futures. By Stephen King.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 7,
     "time": "70 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_dracula",
+    "type": "BOOK",
+    "name": {
+      "str": "Dracula",
+      "str_pl": "copies of Dracula"
+    },
+    "description": "A gothic horror classic told through letters and journals, following a Transylvanian count's move to England. By Bram Stoker.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_dune_house_atreides",
+    "type": "BOOK",
+    "name": {
+      "str": "Dune: House Atreides",
+      "str_pl": "copies of Dune: House Atreides"
+    },
+    "description": "A science-fiction prequel of noble houses, desert planets, and political intrigue. By Brian Herbert and Kevin J. Anderson.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 7,
+    "time": "70 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_dungeon_anarchists_cookbook",
+    "type": "BOOK",
+    "name": {
+      "str": "The Dungeon Anarchist's Cookbook",
+      "str_pl": "copies of The Dungeon Anarchist's Cookbook"
+    },
+    "description": "The third dungeon-crawl adventure, full of traps, factions, and increasingly unhinged floor mechanics. By Matt Dinniman.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 6,
+    "time": "60 m",
     "fun": 3
   },
   {
-    "id": "mmb_black_wind",
+    "id": "mmb_enders_shadow",
     "type": "BOOK",
     "name": {
-      "str": "Black Wind",
-      "str_pl": "copies of Black Wind"
+      "str": "Ender's Shadow",
+      "str_pl": "copies of Ender's Shadow"
     },
-    "description": "A Dirk Pitt adventure novel chasing a decades-old weapon across the Pacific. By Clive Cussler and Dirk Cussler.",
+    "description": "A science-fiction novel retelling a child-soldier war from the perspective of a brilliant street kid. By Orson Scott Card.",
     "copy-from": "paperback_novel",
     "price": "14 USD",
-    "intelligence": 6,
+    "intelligence": 7,
     "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_endless_apocalypse",
+    "type": "BOOK",
+    "name": {
+      "str": "Endless Apocalypse Short Stories",
+      "str_pl": "copies of Endless Apocalypse Short Stories"
+    },
+    "description": "An anthology of apocalypse stories, classic and new, about the end of civilized life.",
+    "copy-from": "paperback_novel",
+    "price": "20 USD",
+    "intelligence": 7,
+    "time": "90 m",
     "fun": 2
   },
   {
@@ -266,43 +238,15 @@
     "fun": 0
   },
   {
-    "id": "mmb_enders_shadow",
+    "id": "mmb_final_remnant",
     "type": "BOOK",
     "name": {
-      "str": "Ender's Shadow",
-      "str_pl": "copies of Ender's Shadow"
+      "str": "The Final Remnant",
+      "str_pl": "copies of The Final Remnant"
     },
-    "description": "A science-fiction novel retelling a child-soldier war from the perspective of a brilliant street kid. By Orson Scott Card.",
-    "copy-from": "paperback_novel",
-    "price": "14 USD",
-    "intelligence": 7,
-    "time": "60 m",
-    "fun": 3
-  },
-  {
-    "id": "mmb_infinite_sea",
-    "type": "BOOK",
-    "name": {
-      "str": "The Infinite Sea",
-      "str_pl": "copies of The Infinite Sea"
-    },
-    "description": "A young-adult alien-invasion novel about survivors who can no longer trust anyone, including each other. By Rick Yancey.",
+    "description": "An apocalyptic thriller about faith, survival, and the last days of a collapsing world. By Terry James and Heather Renae.",
     "copy-from": "paperback_novel",
     "price": "12 USD",
-    "intelligence": 6,
-    "time": "50 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_lockdown_escape_furnace",
-    "type": "BOOK",
-    "name": {
-      "str": "Lockdown: Escape from Furnace",
-      "str_pl": "copies of Lockdown: Escape from Furnace"
-    },
-    "description": "A young-adult horror novel about a boy framed for murder and sent to a brutal underground prison. By Alexander Gordon Smith.",
-    "copy-from": "paperback_novel",
-    "price": "10 USD",
     "intelligence": 6,
     "time": "40 m",
     "fun": 2
@@ -322,45 +266,59 @@
     "fun": 2
   },
   {
-    "id": "mmb_dune_house_atreides",
+    "id": "mmb_forager",
     "type": "BOOK",
     "name": {
-      "str": "Dune: House Atreides",
-      "str_pl": "copies of Dune: House Atreides"
+      "str": "Forager",
+      "str_pl": "copies of Forager"
     },
-    "description": "A science-fiction prequel of noble houses, desert planets, and political intrigue. By Brian Herbert and Kevin J. Anderson.",
+    "description": "A science-fiction survival novel about a lone man eking out a life on a hostile alien world. By Peter R. Stone.",
     "copy-from": "paperback_novel",
-    "price": "14 USD",
-    "intelligence": 7,
-    "time": "70 m",
+    "price": "10 USD",
+    "intelligence": 6,
+    "time": "40 m",
     "fun": 2
   },
   {
-    "id": "mmb_behind_enemy_lines",
+    "id": "mmb_gate_feral_gods",
     "type": "BOOK",
     "name": {
-      "str": "Behind Enemy Lines",
-      "str_pl": "copies of Behind Enemy Lines"
+      "str": "The Gate of the Feral Gods",
+      "str_pl": "copies of The Gate of the Feral Gods"
     },
-    "description": "A military history of operations conducted behind enemy lines. The spine gives no subtitle. By Doyle.",
+    "description": "A dungeon-crawl adventure novel where televised survival, monsters, and dark comedy collide. By Matt Dinniman.",
     "copy-from": "paperback_novel",
-    "price": "12 USD",
-    "intelligence": 7,
-    "time": "50 m",
-    "fun": 1
+    "price": "18 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 3
   },
   {
-    "id": "mmb_underground_vol1",
+    "id": "mmb_gears_aspho_fields",
     "type": "BOOK",
     "name": {
-      "str": "Underground, Volume 1",
-      "str_pl": "copies of Underground, Volume 1"
+      "str": "Gears of War: Aspho Fields",
+      "str_pl": "copies of Gears of War: Aspho Fields"
     },
-    "description": "The first volume of a graphic novel set in a harsh underground world. By JR de Bard.",
+    "description": "A military science-fiction novel about soldiers, brotherhood, and a battle that still haunts them. By Karen Traviss.",
     "copy-from": "paperback_novel",
     "price": "12 USD",
-    "intelligence": 5,
-    "time": "20 m",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_halo_fractures",
+    "type": "BOOK",
+    "name": {
+      "str": "Halo: Fractures",
+      "str_pl": "copies of Halo: Fractures"
+    },
+    "description": "A collection of short stories set across the Halo universe, from soldiers to civilians caught in the war. By various authors.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 6,
+    "time": "50 m",
     "fun": 2
   },
   {
@@ -378,18 +336,32 @@
     "fun": 2
   },
   {
-    "id": "mmb_world_war_z",
+    "id": "mmb_infinite_sea",
     "type": "BOOK",
     "name": {
-      "str": "World War Z",
-      "str_pl": "copies of World War Z"
+      "str": "The Infinite Sea",
+      "str_pl": "copies of The Infinite Sea"
     },
-    "description": "An oral history of a global zombie war, told through interviews with survivors around the world. By Max Brooks. Entertaining, but it is fiction from another world — it contains no real useful information about the zombies that you have been facing.",
+    "description": "A young-adult alien-invasion novel about survivors who can no longer trust anyone, including each other. By Rick Yancey.",
     "copy-from": "paperback_novel",
-    "price": "18 USD",
+    "price": "12 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_living_dead_romero",
+    "type": "BOOK",
+    "name": {
+      "str": "The Living Dead",
+      "str_pl": "copies of The Living Dead"
+    },
+    "description": "A sprawling novel of the zombie apocalypse from its first day onward. By George A. Romero and Daniel Kraus. Fiction, though: it contains no real useful information about the zombies that you have been facing.",
+    "copy-from": "paperback_novel",
+    "price": "28 USD",
     "intelligence": 7,
-    "time": "60 m",
-    "fun": 3
+    "time": "90 m",
+    "fun": 2
   },
   {
     "id": "mmb_living_dead_2",
@@ -406,41 +378,97 @@
     "fun": 2
   },
   {
-    "id": "mmb_zombies_encounters",
+    "id": "mmb_lockdown_escape_furnace",
     "type": "BOOK",
     "name": {
-      "str": "Zombies: Encounters with the Hungry Dead",
-      "str_pl": "copies of Zombies: Encounters with the Hungry Dead"
+      "str": "Lockdown: Escape from Furnace",
+      "str_pl": "copies of Lockdown: Escape from Furnace"
     },
-    "description": "An anthology of zombie encounters, from the classic to the contemporary. Edited by John Skipp. The encounters are invented, however, and offer no real useful information about the zombies that you have been facing.",
+    "description": "A young-adult horror novel about a boy framed for murder and sent to a brutal underground prison. By Alexander Gordon Smith.",
     "copy-from": "paperback_novel",
-    "price": "18 USD",
-    "intelligence": 7,
+    "price": "10 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_masters_art_of_command",
+    "type": "BOOK",
+    "name": {
+      "str": "Masters of the Art of Command",
+      "str_pl": "copies of Masters of the Art of Command"
+    },
+    "description": "A study of great captains and how they led armies to victory. By Martin Blumenson and James L. Stokesbury.",
+    "copy-from": "paperback_novel",
+    "price": "25 USD",
+    "intelligence": 8,
     "time": "80 m",
     "fun": 2
   },
   {
-    "id": "mmb_thunder_and_ashes",
+    "id": "mmb_metro_2033",
     "type": "BOOK",
     "name": {
-      "str": "Thunder and Ashes",
-      "str_pl": "copies of Thunder and Ashes"
+      "str": "Metro 2033",
+      "str_pl": "copies of Metro 2033"
     },
-    "description": "The second Morningstar Strain novel, as a military convoy pushes through a country overrun by the infected. By Z. A. Recht. Its infected are fictional, though, and it contains no real useful information about the zombies that you have been facing.",
+    "description": "A post-apocalyptic novel set in the Moscow metro tunnels, where station-cities fight monsters and each other. By Dmitry Glukhovsky.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
-    "intelligence": 6,
+    "intelligence": 7,
+    "time": "70 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_modern_american_snipers",
+    "type": "BOOK",
+    "name": {
+      "str": "Modern American Snipers",
+      "str_pl": "copies of Modern American Snipers"
+    },
+    "description": "A nonfiction account of American military snipers and the missions they carried out. By Chris Martin.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
+    "intelligence": 7,
     "time": "60 m",
+    "fun": 1
+  },
+  {
+    "id": "mmb_nights_of_the_living_dead",
+    "type": "BOOK",
+    "name": {
+      "str": "Nights of the Living Dead",
+      "str_pl": "copies of Nights of the Living Dead"
+    },
+    "description": "An anthology of stories set around the night the dead first rose. Edited by George A. Romero and Jonathan Maberry. The stories are fiction and contain no real useful information about the zombies that you have been facing.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
+    "intelligence": 7,
+    "time": "70 m",
     "fun": 2
   },
   {
-    "id": "mmb_survivors_recht",
+    "id": "mmb_operation_bounce_house",
     "type": "BOOK",
     "name": {
-      "str": "Survivors",
-      "str_pl": "copies of Survivors"
+      "str": "Operation Bounce House",
+      "str_pl": "copies of Operation Bounce House"
     },
-    "description": "The third Morningstar Strain novel, following scattered survivors as the infected close in. By Z. A. Recht. A work of fiction — it contains no real useful information about the zombies that you have been facing.",
+    "description": "A science-fiction adventure about a backwater colony, remote-controlled war machines, and very bad odds. By Matt Dinniman.",
+    "copy-from": "paperback_novel",
+    "price": "20 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_patient_zero",
+    "type": "BOOK",
+    "name": {
+      "str": "Patient Zero",
+      "str_pl": "copies of Patient Zero"
+    },
+    "description": "A thriller about a covert team hunting weaponized zombies before they are unleashed. By Jonathan Maberry. Fictional weaponized zombies, though — it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 6,
@@ -462,73 +490,17 @@
     "fun": 2
   },
   {
-    "id": "mmb_patient_zero",
+    "id": "mmb_prey_crichton",
     "type": "BOOK",
     "name": {
-      "str": "Patient Zero",
-      "str_pl": "copies of Patient Zero"
+      "str": "Prey",
+      "str_pl": "copies of Prey"
     },
-    "description": "A thriller about a covert team hunting weaponized zombies before they are unleashed. By Jonathan Maberry. Fictional weaponized zombies, though — it contains no real useful information about the zombies that you have been facing.",
+    "description": "A thriller about swarms of microscopic machines evolving beyond their creators' control. By Michael Crichton.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
-    "intelligence": 6,
-    "time": "60 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_nights_of_the_living_dead",
-    "type": "BOOK",
-    "name": {
-      "str": "Nights of the Living Dead",
-      "str_pl": "copies of Nights of the Living Dead"
-    },
-    "description": "An anthology of stories set around the night the dead first rose. Edited by George A. Romero and Jonathan Maberry. The stories are fiction and contain no real useful information about the zombies that you have been facing.",
-    "copy-from": "paperback_novel",
-    "price": "18 USD",
     "intelligence": 7,
-    "time": "70 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_zombie_combat_manual",
-    "type": "BOOK",
-    "name": {
-      "str": "The Zombie Combat Manual",
-      "str_pl": "copies of The Zombie Combat Manual"
-    },
-    "description": "A tongue-in-cheek guide to fighting the living dead, from weapons to tactics. By Roger Ma. Despite the title, it is a joke book, not a field manual — it contains no real useful information about the zombies that you have been facing.",
-    "copy-from": "paperback_novel",
-    "price": "15 USD",
-    "intelligence": 6,
-    "time": "40 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_art_of_war",
-    "type": "BOOK",
-    "name": {
-      "str": "The Art of War",
-      "str_pl": "copies of The Art of War"
-    },
-    "description": "The classic treatise on strategy, deception, and winning without fighting. By Sun Tzu.",
-    "copy-from": "paperback_novel",
-    "price": "15 USD",
-    "intelligence": 8,
-    "time": "40 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_masters_art_of_command",
-    "type": "BOOK",
-    "name": {
-      "str": "Masters of the Art of Command",
-      "str_pl": "copies of Masters of the Art of Command"
-    },
-    "description": "A study of great captains and how they led armies to victory. By Martin Blumenson and James L. Stokesbury.",
-    "copy-from": "paperback_novel",
-    "price": "25 USD",
-    "intelligence": 8,
-    "time": "80 m",
+    "time": "60 m",
     "fun": 2
   },
   {
@@ -546,31 +518,31 @@
     "fun": 2
   },
   {
-    "id": "mmb_dead_zone",
+    "id": "mmb_summon_up_the_blood",
     "type": "BOOK",
     "name": {
-      "str": "The Dead Zone",
-      "str_pl": "copies of The Dead Zone"
+      "str": "Summon Up the Blood",
+      "str_pl": "copies of Summon Up the Blood"
     },
-    "description": "A man wakes from a coma with a psychic gift that shows him terrible futures. By Stephen King.",
+    "description": "A historical crime novel set in wartime London, following a detective hunting a killer. By R. N. Morris.",
     "copy-from": "paperback_novel",
-    "price": "16 USD",
+    "price": "12 USD",
     "intelligence": 7,
-    "time": "70 m",
+    "time": "50 m",
     "fun": 2
   },
   {
-    "id": "mmb_zombie_survival_guide",
+    "id": "mmb_survivors_recht",
     "type": "BOOK",
     "name": {
-      "str": "The Zombie Survival Guide",
-      "str_pl": "copies of The Zombie Survival Guide"
+      "str": "Survivors",
+      "str_pl": "copies of Survivors"
     },
-    "description": "A deadpan manual of preparation, weapons, and tactics for a zombie outbreak. By Max Brooks. Despite the title, its advice is fictional and outdated — it contains no real useful information about the zombies that you have been facing.",
+    "description": "The third Morningstar Strain novel, following scattered survivors as the infected close in. By Z. A. Recht. A work of fiction — it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
-    "price": "15 USD",
+    "price": "16 USD",
     "intelligence": 6,
-    "time": "50 m",
+    "time": "60 m",
     "fun": 2
   },
   {
@@ -588,31 +560,73 @@
     "fun": 2
   },
   {
-    "id": "mmb_endless_apocalypse",
+    "id": "mmb_thunder_and_ashes",
     "type": "BOOK",
     "name": {
-      "str": "Endless Apocalypse Short Stories",
-      "str_pl": "copies of Endless Apocalypse Short Stories"
+      "str": "Thunder and Ashes",
+      "str_pl": "copies of Thunder and Ashes"
     },
-    "description": "An anthology of apocalypse stories, classic and new, about the end of civilized life.",
+    "description": "The second Morningstar Strain novel, as a military convoy pushes through a country overrun by the infected. By Z. A. Recht. Its infected are fictional, though, and it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
-    "price": "20 USD",
-    "intelligence": 7,
-    "time": "90 m",
+    "price": "16 USD",
+    "intelligence": 6,
+    "time": "60 m",
     "fun": 2
   },
   {
-    "id": "mmb_living_dead_romero",
+    "id": "mmb_underground_vol1",
     "type": "BOOK",
     "name": {
-      "str": "The Living Dead",
-      "str_pl": "copies of The Living Dead"
+      "str": "Underground, Volume 1",
+      "str_pl": "copies of Underground, Volume 1"
     },
-    "description": "A sprawling novel of the zombie apocalypse from its first day onward. By George A. Romero and Daniel Kraus. Fiction, though: it contains no real useful information about the zombies that you have been facing.",
+    "description": "The first volume of a graphic novel set in a harsh underground world. By JR de Bard.",
     "copy-from": "paperback_novel",
-    "price": "28 USD",
+    "price": "12 USD",
+    "intelligence": 5,
+    "time": "20 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_world_war_z",
+    "type": "BOOK",
+    "name": {
+      "str": "World War Z",
+      "str_pl": "copies of World War Z"
+    },
+    "description": "An oral history of a global zombie war, told through interviews with survivors around the world. By Max Brooks. Entertaining, but it is fiction from another world — it contains no real useful information about the zombies that you have been facing.",
+    "copy-from": "paperback_novel",
+    "price": "18 USD",
     "intelligence": 7,
-    "time": "90 m",
+    "time": "60 m",
+    "fun": 3
+  },
+  {
+    "id": "mmb_zombie_combat_manual",
+    "type": "BOOK",
+    "name": {
+      "str": "The Zombie Combat Manual",
+      "str_pl": "copies of The Zombie Combat Manual"
+    },
+    "description": "A tongue-in-cheek guide to fighting the living dead, from weapons to tactics. By Roger Ma. Despite the title, it is a joke book, not a field manual — it contains no real useful information about the zombies that you have been facing.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 6,
+    "time": "40 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_zombie_survival_guide",
+    "type": "BOOK",
+    "name": {
+      "str": "The Zombie Survival Guide",
+      "str_pl": "copies of The Zombie Survival Guide"
+    },
+    "description": "A deadpan manual of preparation, weapons, and tactics for a zombie outbreak. By Max Brooks. Despite the title, its advice is fictional and outdated — it contains no real useful information about the zombies that you have been facing.",
+    "copy-from": "paperback_novel",
+    "price": "15 USD",
+    "intelligence": 6,
+    "time": "50 m",
     "fun": 2
   },
   {
@@ -630,31 +644,17 @@
     "fun": 2
   },
   {
-    "id": "mmb_children_of_the_atom",
+    "id": "mmb_zombies_encounters",
     "type": "BOOK",
     "name": {
-      "str": "Children of the Atom",
-      "str_pl": "copies of Children of the Atom"
+      "str": "Zombies: Encounters with the Hungry Dead",
+      "str_pl": "copies of Zombies: Encounters with the Hungry Dead"
     },
-    "description": "A science-fiction novel about children born with extraordinary minds after atomic exposure. By Wilmar Shiras.",
+    "description": "An anthology of zombie encounters, from the classic to the contemporary. Edited by John Skipp. The encounters are invented, however, and offer no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
-    "price": "15 USD",
+    "price": "18 USD",
     "intelligence": 7,
-    "time": "60 m",
-    "fun": 2
-  },
-  {
-    "id": "mmb_prey_crichton",
-    "type": "BOOK",
-    "name": {
-      "str": "Prey",
-      "str_pl": "copies of Prey"
-    },
-    "description": "A thriller about swarms of microscopic machines evolving beyond their creators' control. By Michael Crichton.",
-    "copy-from": "paperback_novel",
-    "price": "16 USD",
-    "intelligence": 7,
-    "time": "60 m",
+    "time": "80 m",
     "fun": 2
   }
 ]

@@ -9,31 +9,7 @@
         "prob": 2
       },
       {
-        "item": "mmb_dracula",
-        "prob": 2
-      },
-      {
-        "item": "mmb_gate_feral_gods",
-        "prob": 2
-      },
-      {
-        "item": "mmb_dungeon_anarchists_cookbook",
-        "prob": 2
-      },
-      {
-        "item": "mmb_carls_doomsday_scenario",
-        "prob": 2
-      },
-      {
-        "item": "mmb_operation_bounce_house",
-        "prob": 2
-      },
-      {
-        "item": "mmb_modern_american_snipers",
-        "prob": 2
-      },
-      {
-        "item": "mmb_ben_hur",
+        "item": "mmb_art_of_war",
         "prob": 2
       },
       {
@@ -41,35 +17,11 @@
         "prob": 2
       },
       {
-        "item": "mmb_condors_fury",
+        "item": "mmb_behind_enemy_lines",
         "prob": 2
       },
       {
-        "item": "mmb_final_remnant",
-        "prob": 2
-      },
-      {
-        "item": "mmb_halo_fractures",
-        "prob": 2
-      },
-      {
-        "item": "mmb_summon_up_the_blood",
-        "prob": 2
-      },
-      {
-        "item": "mmb_forager",
-        "prob": 2
-      },
-      {
-        "item": "mmb_city_of_ember",
-        "prob": 2
-      },
-      {
-        "item": "mmb_gears_aspho_fields",
-        "prob": 2
-      },
-      {
-        "item": "mmb_metro_2033",
+        "item": "mmb_ben_hur",
         "prob": 2
       },
       {
@@ -77,111 +29,7 @@
         "prob": 2
       },
       {
-        "item": "mmb_face_third_reich",
-        "prob": 2
-      },
-      {
-        "item": "mmb_enders_shadow",
-        "prob": 2
-      },
-      {
-        "item": "mmb_infinite_sea",
-        "prob": 2
-      },
-      {
-        "item": "mmb_lockdown_escape_furnace",
-        "prob": 2
-      },
-      {
-        "item": "mmb_final_six",
-        "prob": 2
-      },
-      {
-        "item": "mmb_dune_house_atreides",
-        "prob": 2
-      },
-      {
-        "item": "mmb_behind_enemy_lines",
-        "prob": 2
-      },
-      {
-        "item": "mmb_underground_vol1",
-        "prob": 2
-      },
-      {
-        "item": "mmb_henchpersons_guide_unionizing",
-        "prob": 2
-      },
-      {
-        "item": "mmb_world_war_z",
-        "prob": 2
-      },
-      {
-        "item": "mmb_living_dead_2",
-        "prob": 2
-      },
-      {
-        "item": "mmb_zombies_encounters",
-        "prob": 2
-      },
-      {
-        "item": "mmb_thunder_and_ashes",
-        "prob": 2
-      },
-      {
-        "item": "mmb_survivors_recht",
-        "prob": 2
-      },
-      {
-        "item": "mmb_plague_of_the_dead",
-        "prob": 2
-      },
-      {
-        "item": "mmb_patient_zero",
-        "prob": 2
-      },
-      {
-        "item": "mmb_nights_of_the_living_dead",
-        "prob": 2
-      },
-      {
-        "item": "mmb_zombie_combat_manual",
-        "prob": 2
-      },
-      {
-        "item": "mmb_art_of_war",
-        "prob": 2
-      },
-      {
-        "item": "mmb_masters_art_of_command",
-        "prob": 2
-      },
-      {
-        "item": "mmb_selected_works_poe",
-        "prob": 2
-      },
-      {
-        "item": "mmb_dead_zone",
-        "prob": 2
-      },
-      {
-        "item": "mmb_zombie_survival_guide",
-        "prob": 2
-      },
-      {
-        "item": "mmb_tales_of_horror_lovecraft",
-        "prob": 2
-      },
-      {
-        "item": "mmb_endless_apocalypse",
-        "prob": 2
-      },
-      {
-        "item": "mmb_living_dead_romero",
-        "prob": 2
-      },
-      {
-        "item": "mmb_zombie_indiana",
+        "item": "mmb_carls_doomsday_scenario",
         "prob": 2
       },
       {
@@ -189,7 +37,159 @@
         "prob": 2
       },
       {
+        "item": "mmb_city_of_ember",
+        "prob": 2
+      },
+      {
+        "item": "mmb_condors_fury",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dead_zone",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dracula",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dune_house_atreides",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dungeon_anarchists_cookbook",
+        "prob": 2
+      },
+      {
+        "item": "mmb_enders_shadow",
+        "prob": 2
+      },
+      {
+        "item": "mmb_endless_apocalypse",
+        "prob": 2
+      },
+      {
+        "item": "mmb_face_third_reich",
+        "prob": 2
+      },
+      {
+        "item": "mmb_final_remnant",
+        "prob": 2
+      },
+      {
+        "item": "mmb_final_six",
+        "prob": 2
+      },
+      {
+        "item": "mmb_forager",
+        "prob": 2
+      },
+      {
+        "item": "mmb_gate_feral_gods",
+        "prob": 2
+      },
+      {
+        "item": "mmb_gears_aspho_fields",
+        "prob": 2
+      },
+      {
+        "item": "mmb_halo_fractures",
+        "prob": 2
+      },
+      {
+        "item": "mmb_henchpersons_guide_unionizing",
+        "prob": 2
+      },
+      {
+        "item": "mmb_infinite_sea",
+        "prob": 2
+      },
+      {
+        "item": "mmb_living_dead_romero",
+        "prob": 2
+      },
+      {
+        "item": "mmb_living_dead_2",
+        "prob": 2
+      },
+      {
+        "item": "mmb_lockdown_escape_furnace",
+        "prob": 2
+      },
+      {
+        "item": "mmb_masters_art_of_command",
+        "prob": 2
+      },
+      {
+        "item": "mmb_metro_2033",
+        "prob": 2
+      },
+      {
+        "item": "mmb_modern_american_snipers",
+        "prob": 2
+      },
+      {
+        "item": "mmb_nights_of_the_living_dead",
+        "prob": 2
+      },
+      {
+        "item": "mmb_operation_bounce_house",
+        "prob": 2
+      },
+      {
+        "item": "mmb_patient_zero",
+        "prob": 2
+      },
+      {
+        "item": "mmb_plague_of_the_dead",
+        "prob": 2
+      },
+      {
         "item": "mmb_prey_crichton",
+        "prob": 2
+      },
+      {
+        "item": "mmb_selected_works_poe",
+        "prob": 2
+      },
+      {
+        "item": "mmb_summon_up_the_blood",
+        "prob": 2
+      },
+      {
+        "item": "mmb_survivors_recht",
+        "prob": 2
+      },
+      {
+        "item": "mmb_tales_of_horror_lovecraft",
+        "prob": 2
+      },
+      {
+        "item": "mmb_thunder_and_ashes",
+        "prob": 2
+      },
+      {
+        "item": "mmb_underground_vol1",
+        "prob": 2
+      },
+      {
+        "item": "mmb_world_war_z",
+        "prob": 2
+      },
+      {
+        "item": "mmb_zombie_combat_manual",
+        "prob": 2
+      },
+      {
+        "item": "mmb_zombie_survival_guide",
+        "prob": 2
+      },
+      {
+        "item": "mmb_zombie_indiana",
+        "prob": 2
+      },
+      {
+        "item": "mmb_zombies_encounters",
         "prob": 2
       }
     ]
