@@ -2,7 +2,7 @@
 
 This is an addition that adds on various books, both for fun and for skills
 
-A Cataclysm: Bright Nights mod adding 49 real books: 47 recreational books spawning wherever novels spawn, plus 2 skill books in their skill pools.
+A Cataclysm: Bright Nights mod adding 57 real books: 55 recreational books spawning wherever novels spawn, plus 2 skill books in their skill pools.
 
 ## Recreational books
 
@@ -16,8 +16,11 @@ A Cataclysm: Bright Nights mod adding 49 real books: 47 recreational books spawn
 - Children of the Atom by Wilmar Shiras
 - The City of Ember by Jeanne DuPrau
 - Condor's Fury by Clive Cussler and Graham Brown
+- The Corporation Wars: Insurgence by Ken MacLeod
+- The Darwin Elevator by Jason M. Hough
 - The Dead Zone by Stephen King
 - Dracula by Bram Stoker
+- Dread Empire's Fall: The Sundering by Walter Jon Williams
 - Dune: House Atreides by Brian Herbert and Kevin J. Anderson
 - The Dungeon Anarchist's Cookbook by Matt Dinniman
 - Ender's Shadow by Orson Scott Card
@@ -29,14 +32,18 @@ A Cataclysm: Bright Nights mod adding 49 real books: 47 recreational books spawn
 - The Gate of the Feral Gods by Matt Dinniman
 - Gears of War: Aspho Fields by Karen Traviss
 - Halo: Fractures by various authors
+- Havoc by Ann Aguirre
 - The Henchperson's Guide to Unionizing by Marshall J. Moore
 - The Infinite Sea by Rick Yancey
+- The Life Below by Alexandra Monir
 - The Living Dead by George A. Romero and Daniel Kraus
 - The Living Dead 2 by John Joseph Adams
 - Lockdown: Escape from Furnace by Alexander Gordon Smith
 - Masters of the Art of Command by Martin Blumenson and James L. Stokesbury
 - Metro 2033 by Dmitry Glukhovsky
 - Modern American Snipers by Chris Martin
+- Monster Hunter International by Larry Correia
+- Nanotime by Bart Kosko
 - Nights of the Living Dead by George A. Romero and Jonathan Maberry
 - Operation Bounce House by Matt Dinniman
 - Patient Zero by Jonathan Maberry
@@ -47,6 +54,7 @@ A Cataclysm: Bright Nights mod adding 49 real books: 47 recreational books spawn
 - Survivors by Z. A. Recht
 - Tales of Horror by H. P. Lovecraft
 - Thunder and Ashes by Z. A. Recht
+- Typhoon Fury by Clive Cussler and Boyd Morrison
 - Underground, Volume 1 by JR de Bard
 - World War Z by Max Brooks
 - The Zombie Combat Manual by Roger Ma

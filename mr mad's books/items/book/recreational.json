@@ -140,6 +140,34 @@
     "fun": 2
   },
   {
+    "id": "mmb_corporation_wars_insurgence",
+    "type": "BOOK",
+    "name": {
+      "str": "The Corporation Wars: Insurgence",
+      "str_pl": "copies of The Corporation Wars: Insurgence"
+    },
+    "description": "A science-fiction novel of uploaded minds, robot fleets, and a war over who gets to be reborn in the flesh. By Ken MacLeod.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_darwin_elevator",
+    "type": "BOOK",
+    "name": {
+      "str": "The Darwin Elevator",
+      "str_pl": "copies of The Darwin Elevator"
+    },
+    "description": "A science-fiction novel about a space elevator over a plague-ravaged Earth and the scavengers who risk the alien aura below it. By Jason M. Hough.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 6,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
     "id": "mmb_dead_zone",
     "type": "BOOK",
     "name": {
@@ -161,6 +189,20 @@
       "str_pl": "copies of Dracula"
     },
     "description": "A gothic horror classic told through letters and journals, following a Transylvanian count's move to England. By Bram Stoker.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 7,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_dread_empires_fall_sundering",
+    "type": "BOOK",
+    "name": {
+      "str": "Dread Empire's Fall: The Sundering",
+      "str_pl": "copies of Dread Empire's Fall: The Sundering"
+    },
+    "description": "A military science-fiction novel of a collapsing empire, fleet battles, and the first shots of a civil war. By Walter Jon Williams.",
     "copy-from": "paperback_novel",
     "price": "12 USD",
     "intelligence": 7,
@@ -322,6 +364,20 @@
     "fun": 2
   },
   {
+    "id": "mmb_havoc",
+    "type": "BOOK",
+    "name": {
+      "str": "Havoc",
+      "str_pl": "copies of Havoc"
+    },
+    "description": "The second Dred Chronicles novel, as a prison-ship crew of convicts fights to survive a death sentence. By Ann Aguirre.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
     "id": "mmb_henchpersons_guide_unionizing",
     "type": "BOOK",
     "name": {
@@ -345,6 +401,20 @@
     "description": "A young-adult alien-invasion novel about survivors who can no longer trust anyone, including each other. By Rick Yancey.",
     "copy-from": "paperback_novel",
     "price": "12 USD",
+    "intelligence": 6,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_life_below",
+    "type": "BOOK",
+    "name": {
+      "str": "The Life Below",
+      "str_pl": "copies of The Life Below"
+    },
+    "description": "A science-fiction novel about a generation ship's crew searching for a new home among the stars. By Alexandra Monir.",
+    "copy-from": "paperback_novel",
+    "price": "16 USD",
     "intelligence": 6,
     "time": "50 m",
     "fun": 2
@@ -434,6 +504,34 @@
     "fun": 1
   },
   {
+    "id": "mmb_monster_hunter_international",
+    "type": "BOOK",
+    "name": {
+      "str": "Monster Hunter International",
+      "str_pl": "copies of Monster Hunter International"
+    },
+    "description": "An action-horror novel about a secret company of monster hunters-for-hire and the recruit thrown into their war. By Larry Correia.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 5,
+    "time": "60 m",
+    "fun": 2
+  },
+  {
+    "id": "mmb_nanotime",
+    "type": "BOOK",
+    "name": {
+      "str": "Nanotime",
+      "str_pl": "copies of Nanotime"
+    },
+    "description": "A science-fiction novel about nanotechnology, a runaway invention, and the people hunting it down. By Bart Kosko.",
+    "copy-from": "paperback_novel",
+    "price": "12 USD",
+    "intelligence": 7,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
     "id": "mmb_nights_of_the_living_dead",
     "type": "BOOK",
     "name": {
@@ -468,7 +566,7 @@
       "str": "Patient Zero",
       "str_pl": "copies of Patient Zero"
     },
-    "description": "A thriller about a covert team hunting weaponized zombies before they are unleashed. By Jonathan Maberry. Fictional weaponized zombies, though — it contains no real useful information about the zombies that you have been facing.",
+    "description": "A thriller about a covert team hunting weaponized zombies before they are unleashed. By Jonathan Maberry. Fictional weaponized zombies, though \u2014 it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 6,
@@ -538,7 +636,7 @@
       "str": "Survivors",
       "str_pl": "copies of Survivors"
     },
-    "description": "The third Morningstar Strain novel, following scattered survivors as the infected close in. By Z. A. Recht. A work of fiction — it contains no real useful information about the zombies that you have been facing.",
+    "description": "The third Morningstar Strain novel, following scattered survivors as the infected close in. By Z. A. Recht. A work of fiction \u2014 it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "16 USD",
     "intelligence": 6,
@@ -574,6 +672,20 @@
     "fun": 2
   },
   {
+    "id": "mmb_typhoon_fury",
+    "type": "BOOK",
+    "name": {
+      "str": "Typhoon Fury",
+      "str_pl": "copies of Typhoon Fury"
+    },
+    "description": "An Oregon Files adventure novel of a lost treasure, a typhoon, and a race across the Pacific. By Clive Cussler and Boyd Morrison.",
+    "copy-from": "paperback_novel",
+    "price": "14 USD",
+    "intelligence": 5,
+    "time": "50 m",
+    "fun": 2
+  },
+  {
     "id": "mmb_underground_vol1",
     "type": "BOOK",
     "name": {
@@ -594,7 +706,7 @@
       "str": "World War Z",
       "str_pl": "copies of World War Z"
     },
-    "description": "An oral history of a global zombie war, told through interviews with survivors around the world. By Max Brooks. Entertaining, but it is fiction from another world — it contains no real useful information about the zombies that you have been facing.",
+    "description": "An oral history of a global zombie war, told through interviews with survivors around the world. By Max Brooks. Entertaining, but it is fiction from another world \u2014 it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "18 USD",
     "intelligence": 7,
@@ -608,7 +720,7 @@
       "str": "The Zombie Combat Manual",
       "str_pl": "copies of The Zombie Combat Manual"
     },
-    "description": "A tongue-in-cheek guide to fighting the living dead, from weapons to tactics. By Roger Ma. Despite the title, it is a joke book, not a field manual — it contains no real useful information about the zombies that you have been facing.",
+    "description": "A tongue-in-cheek guide to fighting the living dead, from weapons to tactics. By Roger Ma. Despite the title, it is a joke book, not a field manual \u2014 it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "15 USD",
     "intelligence": 6,
@@ -622,7 +734,7 @@
       "str": "The Zombie Survival Guide",
       "str_pl": "copies of The Zombie Survival Guide"
     },
-    "description": "A deadpan manual of preparation, weapons, and tactics for a zombie outbreak. By Max Brooks. Despite the title, its advice is fictional and outdated — it contains no real useful information about the zombies that you have been facing.",
+    "description": "A deadpan manual of preparation, weapons, and tactics for a zombie outbreak. By Max Brooks. Despite the title, its advice is fictional and outdated \u2014 it contains no real useful information about the zombies that you have been facing.",
     "copy-from": "paperback_novel",
     "price": "15 USD",
     "intelligence": 6,

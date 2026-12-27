@@ -45,11 +45,23 @@
         "prob": 2
       },
       {
+        "item": "mmb_corporation_wars_insurgence",
+        "prob": 2
+      },
+      {
+        "item": "mmb_darwin_elevator",
+        "prob": 2
+      },
+      {
         "item": "mmb_dead_zone",
         "prob": 2
       },
       {
         "item": "mmb_dracula",
+        "prob": 2
+      },
+      {
+        "item": "mmb_dread_empires_fall_sundering",
         "prob": 2
       },
       {
@@ -97,11 +109,19 @@
         "prob": 2
       },
       {
+        "item": "mmb_havoc",
+        "prob": 2
+      },
+      {
         "item": "mmb_henchpersons_guide_unionizing",
         "prob": 2
       },
       {
         "item": "mmb_infinite_sea",
+        "prob": 2
+      },
+      {
+        "item": "mmb_life_below",
         "prob": 2
       },
       {
@@ -126,6 +146,14 @@
       },
       {
         "item": "mmb_modern_american_snipers",
+        "prob": 2
+      },
+      {
+        "item": "mmb_monster_hunter_international",
+        "prob": 2
+      },
+      {
+        "item": "mmb_nanotime",
         "prob": 2
       },
       {
@@ -166,6 +194,10 @@
       },
       {
         "item": "mmb_thunder_and_ashes",
+        "prob": 2
+      },
+      {
+        "item": "mmb_typhoon_fury",
         "prob": 2
       },
       {
